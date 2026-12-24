@@ -3,7 +3,7 @@
 ## Learning roadmap
 
 - 1. Hello graph (covered): Define state, connect nodes, pass messages between nodes, and run the graph with `invoke()`.
-- 2. State design: Learn how nodes read and update state, how updates replace values by default, and how reducers such as `add_messages` combine updates.
+- 2. State design (done): Learn how nodes read and update state, how updates replace values by default, and how reducers such as `add_messages` combine updates.
 - 3. Control flow: Add conditional routing and loops with clear exit conditions.
 - 4. Streaming: Compare `stream_mode="updates"` (node updates) with `"values"` (full state snapshots).
 - 5. Tools: Connect a model to tools and use tool nodes and routing to execute selected tools.
